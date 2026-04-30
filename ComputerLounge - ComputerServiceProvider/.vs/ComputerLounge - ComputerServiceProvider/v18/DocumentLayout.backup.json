@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\DataAccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceUC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ServiceUC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\customerregistrationuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:customerregistrationuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\CustomerRegistrationUC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerRegistrationUC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\serviceproviderregistrationuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:serviceproviderregistrationuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceProviderRegistrationUC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ServiceProviderRegistrationUC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\SignUpForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SignUpForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\LoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceUC.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceUC.cs",
+              "RelativeDocumentMoniker": "ServiceUC.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceUC.cs",
+              "RelativeToolTip": "ServiceUC.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABgAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\DataAccess.cs",
+              "RelativeDocumentMoniker": "DataAccess.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\DataAccess.cs",
+              "RelativeToolTip": "DataAccess.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerRegistrationUC.cs [Design]",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\CustomerRegistrationUC.cs",
+              "RelativeDocumentMoniker": "CustomerRegistrationUC.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ComputerLounge - ComputerServiceProvider\\CustomerRegistrationUC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-04-25T10:36:09.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerRegistrationUC.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\CustomerRegistrationUC.cs",
+              "RelativeDocumentMoniker": "CustomerRegistrationUC.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\CustomerRegistrationUC.cs",
+              "RelativeToolTip": "CustomerRegistrationUC.cs",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAiwGcAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceProviderRegistrationUC.cs [Design]",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceProviderRegistrationUC.cs",
+              "RelativeDocumentMoniker": "ServiceProviderRegistrationUC.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ComputerLounge - ComputerServiceProvider\\ServiceProviderRegistrationUC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-04-25T10:36:09.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceProviderRegistrationUC.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceProviderRegistrationUC.cs",
+              "RelativeDocumentMoniker": "ServiceProviderRegistrationUC.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\ServiceProviderRegistrationUC.cs",
+              "RelativeToolTip": "ServiceProviderRegistrationUC.cs",
+              "ViewState": "AQIAAKcAAAAAAAAAAAAgwMAAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignUpForm.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignUpForm.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\SignUpForm.cs",
+              "RelativeToolTip": "SignUpForm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\AIUB BSC CSE\\C#\\ComputerLounge - ComputerServiceProvider (1)\\ComputerLounge - ComputerServiceProvider\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:36:09.437Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

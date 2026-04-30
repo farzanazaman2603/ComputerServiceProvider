@@ -1,0 +1,22 @@
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\bin\Debug\ComputerLounge - ComputerServiceProvider.exe.config
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\bin\Debug\ComputerLounge - ComputerServiceProvider.exe
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\bin\Debug\ComputerLounge - ComputerServiceProvider.pdb
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.LoginForm.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.Properties.Resources.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.csproj.GenerateResource.cache
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.exe
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.pdb
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\bin\Debug\MetroFramework.Design.dll
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\bin\Debug\MetroFramework.dll
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge - ComputerServiceProvider.csproj.CopyComplete
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.CustomerRegistrationUC.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.ServiceProviderRegistrationUC.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.SignUpForm.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.AdminHomeForm.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.ApproveServiceProviderUC.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.CustomerHomeForm.resources
+C:\Users\User\source\repos\ComputerLounge - ComputerServiceProvider\obj\Debug\ComputerLounge___ComputerServiceProvider.ServiceUC.resources
